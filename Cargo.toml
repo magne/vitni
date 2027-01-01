@@ -94,7 +94,7 @@ dotenvy = "0.15.7"
 whoami = "2.1.3"
 toml = "1.1.6"
 # import/export formats (vitni-gedcom, vitni-gramps-xml; plugins)
-quick-xml = "0.42.0"
+quick-xml = "0.43.0"
 # place geometry (ADR 0024): geo-types + geozero convert to GeoPackage WKB behind the vitni-db
 # spatial index; geojson is the import/export interchange (vitni-gedcom, vitni-gramps-xml).
 # geozero's own `with-wkb`/`with-gpkg` features cover GeoPackage encoding, so the standalone `wkb`
@@ -105,7 +105,7 @@ geojson = "1.0.0"
 # Digitalarkivet HTML parsing (vitni-digitalarkivet; ADR 0017). Pure CSS-selector scraping
 # plus WHATWG URL parsing for host checks and base-relative link resolution;
 # both verified to build for wasm32-wasip2 (the plugin target).
-scraper = "0.27.0"
+scraper = "0.29.0"
 url = "2.5.8"
 flate2 = { version = "1.1.10", default-features = false, features = ["rust_backend"] }
 # cli frontend
